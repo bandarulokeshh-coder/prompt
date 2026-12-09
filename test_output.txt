@@ -1,0 +1,23 @@
+npm notice run test
+npm notice run vitest run
+(node:15308) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90mC:/Users/lokes/promptwarproject[39m
+
+ [32m✓[39m tests/schemas.test.ts [2m([22m[2m28 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m tests/checks.test.ts [2m([22m[2m40 tests[22m[2m)[22m[32m 29[2mms[22m[39m
+ [32m✓[39m tests/planHandler.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 83[2mms[22m[39m
+ [32m✓[39m tests/orchestrator.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 75[2mms[22m[39m
+ [32m✓[39m tests/infra.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m tests/components.test.tsx [2m([22m[2m14 tests[22m[2m)[22m[33m 2252[2mms[22m[39m
+   [32m✓[39m EventForm [2m(5)[22m
+     [33m[2m✓[22m[39m suggests a minimum when the budget is too low and rejects past dates[33m 452[2mms[22m[39m
+   [32m✓[39m PlanTabs, TrustBadge and PlanActions [2m(5)[22m
+     [33m[2m✓[22m[39m follows the ARIA tabs pattern with arrow-key navigation and is accessible[33m 379[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m6 passed[39m[22m[90m (6)[39m
+[2m      Tests [22m [1m[32m125 passed[39m[22m[90m (125)[39m
+[2m   Start at [22m 12:50:09
+[2m   Duration [22m 5.52s[2m (setup 30%, import 27%, tests 23%, environment 16%, transform 3%, worker 1%)[22m
+
